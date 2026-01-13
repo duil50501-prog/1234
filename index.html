@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>즐거운 4학년 1반 학급 홈페이지</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            꿈을 키우는 4학년 1반
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#notices">알림장</a></li>
+                <li><a href="#timetable">시간표</a></li>
+                <li><a href="#homework">오늘의 과제</a></li>
+                <li><a href="#gallery">우리 반 추억</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>환영합니다! 4학년 1반입니다</h1>
+        <p>우리 반 급훈: "어제보다 오늘 더 성장하는 우리"</p>
+    </section>
+
+    <main class="container">
+        <!-- 알림장 -->
+        <section id="notices" class="card">
+            <h2><i class="fas fa-bullhorn"></i> 우리 반 알림장</h2>
+            <ul class="list-items">
+                <li>
+                    <span>내일은 현장학습 가는 날! 준비물 챙기세요.</span>
+                    <span class="date">2026.01.13</span>
+                </li>
+                <li>
+                    <span>교과서(수학) 42~45페이지 미리 읽어오기</span>
+                    <span class="date">2026.01.12</span>
+                </li>
+                <li>
+                    <span>급식 메뉴: 비빔밥, 불고기, 컵과일</span>
+                    <span class="date">2026.01.11</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 시간표 -->
+        <section id="timetable" class="card">
+            <h2><i class="fas fa-table"></i> 이번 주 시간표</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>교시</th>
+                        <th>월</th>
+                        <th>화</th>
+                        <th>수</th>
+                        <th>목</th>
+                        <th>금</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="period">1</td>
+                        <td>국어</td>
+                        <td>수학</td>
+                        <td>체육</td>
+                        <td>사회</td>
+                        <td>과학</td>
+                    </tr>
+                    <tr>
+                        <td class="period">2</td>
+                        <td>수학</td>
+                        <td>국어</td>
+                        <td>음악</td>
+                        <td>영어</td>
+                        <td>사회</td>
+                    </tr>
+                    <tr>
+                        <td class="period">3</td>
+                        <td>미술</td>
+                        <td>과학</td>
+                        <td>도덕</td>
+                        <td>수학</td>
+                        <td>체육</td>
+                    </tr>
+                    <tr>
+                        <td class="period">4</td>
+                        <td>미술</td>
+                        <td>사회</td>
+                        <td>국어</td>
+                        <td>과학</td>
+                        <td>국어</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 오늘의 과제 -->
+        <section id="homework" class="card">
+            <h2><i class="fas fa-pencil-alt"></i> 오늘의 과제</h2>
+            <ul class="list-items">
+                <li>
+                    <span>[수학] 수익책 24~25쪽 풀기</span>
+                    <span><i class="fas fa-check-circle" style="color: #ccc;"></i></span>
+                </li>
+                <li>
+                    <span>[국어] 독서록 1편 작성하기</span>
+                    <span><i class="fas fa-check-circle" style="color: #ccc;"></i></span>
+                </li>
+                <li>
+                    <span>[일기] 오늘 가장 인상 깊었던 일 쓰기</span>
+                    <span><i class="fas fa-check-circle" style="color: #ccc;"></i></span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 우리 반 추억 (갤러리) -->
+        <section id="gallery" class="card">
+            <h2><i class="fas fa-camera"></i> 우리 반 추억</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background: #ffecb3;"></div>
+                <div class="gallery-item" style="background: #e1f5fe;"></div>
+                <div class="gallery-item" style="background: #f1f8e9;"></div>
+                <div class="gallery-item" style="background: #fce4ec;"></div>
+            </div>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: #666;">
+                더 많은 사진 보러가기 →
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 꿈을 키우는 4학년 1반 학급 홈페이지</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">담임선생님: 홍길동 | 연락처: 010-1234-5678</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
